@@ -533,7 +533,7 @@
     @media (max-width: 760px) {
       .search-row {
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: minmax(max-content, 1fr) minmax(0, 1fr);
         align-items: stretch;
       }
       .search-row input[type="text"] {
@@ -649,6 +649,6 @@
       .catch(function () {});
   })();
   </script>
-  <script src="album_finder.js?v=15" defer></script>
+  <script src="album_finder.js?v=16" defer></script>
 </body>
 </html>

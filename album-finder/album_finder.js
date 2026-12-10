@@ -605,10 +605,10 @@ function enhanceFormatSelect(selectEl) {
       }
       labels.push(o.textContent || o.value);
     }
-    // The visible button uses width: 100%, so offsetWidth tracks the host width — not the
+    // The visible button uses width: 100%, so its width tracks the host width — not the
     // label text. During iOS Safari rubber-band / chrome resize, a transient full-width
-    // layout could lock host.style.width to the viewport. Measure with a detached clone
-    // that uses width: auto so offsetWidth reflects label content only.
+    // layout could lock host.style.width to the viewport. Measure with an offscreen clone
+    // that uses width: auto, and round up so fractional pixels do not clip the label.
     const restore = button.textContent;
     const clone = button.cloneNode(true);
     clone.removeAttribute("id");
@@ -620,7 +620,7 @@ function enhanceFormatSelect(selectEl) {
     let max = 0;
     for (const t of labels) {
       clone.textContent = t;
-      max = Math.max(max, clone.offsetWidth);
+      max = Math.max(max, Math.ceil(clone.getBoundingClientRect().width));
     }
     document.body.removeChild(clone);
     button.textContent = restore;
