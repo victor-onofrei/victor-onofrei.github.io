@@ -1,0 +1,163 @@
+{
+  "version": 3,
+  "shops": [
+    {
+      "label": "Niche Records",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.nicherecords.ro/cauta.html?ce={{q}}&sort=relevance&suport=vinyl_10-vinyl_7-single" }],
+        "cd": [{ "urlTemplate": "https://www.nicherecords.ro/cauta.html?ce={{q}}&sort=relevance&suport=cd_sacd_hdcd_shm-cd_k2hd_uhdcd_xrcd_xrcd2_xrcd24_hqcd" }]
+      }
+    },
+    {
+      "label": "Carturesti",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://carturesti.ro/product/search/{{q}}?suport=Vinyl%7CVinyl%2BCD%7CVinyl%2BDVD%7CVinyl%2BBlu-ray%7CVinyl%2BCD%2BBlu-ray%7CVinyl%2BCD%2BDVD%7CVinyl%2BCD%2BCaseta%7CVinyl%20%2B%20Blu-Ray%7CVinyl%2BBlu-ray%2BDVD&id_product_type=27" }],
+        "cd": [{ "urlTemplate": "https://carturesti.ro/product/search/{{q}}?suport=CD%7CCD%2BDVD%7CVinyl%2BCD%7CCD%2BBlu-Ray%7CSACD%7CCD%2BDVD%2BBlu-ray%7CCD%2BBook%7CHybrid%20SACD%20-%20SACD%7CVinyl%2BCD%2BBlu-ray%7CVinyl%2BCD%2BDVD%7CHybrid%20SACD%7CVinyl%2BCD%2BCaseta%7CCD%2BMC%7CHybrid%20SACD%2BDVD%7CSACD%2BDVD%7CSACDH&id_product_type=27" }]
+      }
+    },
+    {
+      "label": "Muziker",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.muziker.ro/search?q={{q}}&lb.f%5B%5D=Tip%3ALP%20disc&lb.f%5B%5D=Tip%3ALP&lb.f%5B%5D=Tip%3A12%22%20disc%20de%20vinil&lb.f%5B%5D=Tip%3AEdi%C8%9Bie%20limitat%C4%83&lb.f%5B%5D=Tip%3APlic%20pliant&lb.qu=0" }],
+        "cd": [{ "urlTemplate": "https://www.muziker.ro/search?q={{q}}&lb.f%5B%5D=Tip%3ACD&lb.qu=0" }]
+      }
+    },
+    {
+      "label": "Ozone.ro",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.ozone.ro/instantsearchplus/result/?q={{q}}&filters=Categorii,393" }],
+        "cd": [{ "urlTemplate": "https://www.ozone.ro/instantsearchplus/result/?q={{q}}&filters=Categorii,393" }]
+      }
+    },
+    {
+      "label": "Muzica Gramada",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.muzicagramada.ro/search?q={{q}}" }],
+        "cd": [{ "urlTemplate": "https://www.muzicagramada.ro/search?q={{q}}" }]
+      }
+    },
+    {
+      "label": "grooves.land",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.grooves.land/advanced_search_result.php/categories_id/2/keywords/{{q}}/filtercat_id/2/cPath/2/top/100/filter_99999999/CD%252BLP%7CLP%7CVinyl%2BMaxi%7CVinyl%2BSingle" }],
+        "cd": [{ "urlTemplate": "https://www.grooves.land/advanced_search_result.php/categories_id/2/keywords/{{q}}/filtercat_id/2/cPath/2/top/100/filter_99999999/CD%7CCD%252BBlu-Ray%7CCD%252BDVD%7CCD%252BLP%7CCD%2BMaxi%7CSACD%252BCD" }]
+      }
+    },
+    {
+      "label": "Bookcity",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.bookcity.ro/search/{{q}}/category/multimedia-2" }],
+        "cd": [{ "urlTemplate": "https://www.bookcity.ro/search/{{q}}/category/multimedia-2" }]
+      }
+    },
+    {
+      "label": "iMusic",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://imusic.co/vinyl/search?query={{q}}" }],
+        "cd": [{ "urlTemplate": "https://imusic.co/music/search?query={{q}}" }]
+      }
+    },
+    {
+      "label": "HHV",
+      "formats": {
+        "vinyl": [
+          { "label": "new", "urlTemplate": "https://www.hhv.de/en-RO-RON-eu/records/catalog/filter/search-M65N4S11U9?term={{q}}" },
+          { "label": "used", "urlTemplate": "https://www.hhv.de/en-RO-RON-eu/records/catalog/filter/search-M65N5S11?term={{q}}" }
+        ],
+        "cd": [
+          { "label": "new", "urlTemplate": "https://www.hhv.de/en-RO-RON-eu/records/catalog/filter/search-M71N4S11U9?term={{q}}" },
+          { "label": "used", "urlTemplate": "https://www.hhv.de/en-RO-RON-eu/records/catalog/filter/search-M71N5S11?term={{q}}" }
+        ]
+      }
+    },
+    {
+      "label": "LAVinil",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.lavinil.ro/produse?c={{q}}" }],
+        "cd": [{ "urlTemplate": "https://www.lavinil.ro/produse?c={{q}}" }]
+      }
+    },
+    {
+      "label": "Musicplanet",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://musicplanet.ro/search?q={{q}}&filter.p.product_type=vinil" }],
+        "cd": [{ "urlTemplate": "https://musicplanet.ro/search?q={{q}}&filter.p.product_type=cd" }]
+      }
+    },
+    {
+      "label": "Bazar de Muzica",
+      "formats": {
+        "vinyl": [
+          { "label": "new", "urlTemplate": "https://www.bazardemuzica.ro/discuri-vinil-noi?c={{q}}" },
+          { "label": "used", "urlTemplate": "https://www.bazardemuzica.ro/discuri-vinil?c={{q}}" }
+        ],
+        "cd": [
+          { "label": "new", "urlTemplate": "https://www.bazardemuzica.ro/cd-uri-noi?c={{q}}" },
+          { "label": "used", "urlTemplate": "https://www.bazardemuzica.ro/cd-uri?c={{q}}" }
+        ]
+      }
+    },
+    {
+      "label": "Music Box",
+      "formats": {
+        "vinyl": [
+          { "label": "music", "urlTemplate": "https://music-box.ro/index.php?route=product/search&search={{q}}&category_id=65&sub_category=true&description=true" },
+          { "label": "special offers", "urlTemplate": "https://music-box.ro/index.php?route=product/search&search={{q}}&category_id=77&sub_category=true&description=true" }
+        ],
+        "cd": [
+          { "label": "music", "urlTemplate": "https://music-box.ro/index.php?route=product/search&search={{q}}&category_id=26&sub_category=true&description=true" },
+          { "label": "special offers", "urlTemplate": "https://music-box.ro/index.php?route=product/search&search={{q}}&category_id=73&sub_category=true&description=true" }
+        ]
+      }
+    },
+    {
+      "label": "AVstore",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.avstore.ro/cautare/?q={{q}}&id_category=203" }],
+        "cd": [{ "urlTemplate": "https://www.avstore.ro/cautare/?q={{q}}&id_category=202" }]
+      }
+    },
+    {
+      "label": "Two Sides Records",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.twosidesrecords.com/?q={{q}}" }],
+        "cd": [{ "urlTemplate": "https://www.twosidesrecords.com/?q={{q}}" }]
+      }
+    },
+    {
+      "label": "Vibes on Wax",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.vibesonwaxrecords.com/shop/?s={{q}}&post_type=product&filter_format=vinyl" }],
+        "cd": [{ "urlTemplate": "https://www.vibesonwaxrecords.com/shop/?s={{q}}&post_type=product&filter_format=cd" }]
+      }
+    },
+    {
+      "label": "Fonoteca Paradis",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://fonotecaparadis.ro/cautare?controller=search&s={{q}}" }],
+        "cd": [{ "urlTemplate": "https://fonotecaparadis.ro/cautare?controller=search&s={{q}}" }]
+      }
+    },
+    {
+      "label": "Melo Melanj",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://melomelanj.ro/shop/?s={{q}}" }],
+        "cd": []
+      }
+    },
+    {
+      "label": "NearMint",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://nearmint.ro/magazin/_media-vinyl/?post_types=product&s={{q}}" }],
+        "cd": [{ "urlTemplate": "https://nearmint.ro/magazin/_media-cd/?post_types=product&s={{q}}" }]
+      }
+    },
+    {
+      "label": "Libristo",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.libristo.ro/ro/cautare?binding%5B0%5D=AC&t={{q}}" }],
+        "cd": [{ "urlTemplate": "https://www.libristo.ro/ro/cautare?binding%5B0%5D=AA&t={{q}}" }]
+      }
+    }
+  ]
+}
