@@ -629,7 +629,7 @@ function enhanceFormatSelect(selectEl) {
       typeof window !== "undefined" && window.innerWidth > 0
         ? window.innerWidth - 48
         : 520;
-    host.style.width = `${Math.min(max, cap)}px`;
+    host.style.setProperty("--format-select-width", `${Math.min(max, cap)}px`);
   }
 
   let formatSelectResizeTimer = null;
