@@ -199,6 +199,7 @@
     .custom-select-btn,
     .open-all-tabs {
       line-height: 1.2;
+      min-height: 36px;
     }
 
     .custom-select-btn {
@@ -353,7 +354,6 @@
       font-size: 0.8rem;
       font-weight: 500;
       letter-spacing: 0.01em;
-      min-height: 0;
       min-width: 0;
       padding: 8px 10px;
       border-radius: 8px;
@@ -554,15 +554,17 @@
       .open-all-mobile-slot {
         display: contents;
       }
-      .search-row .custom-select-btn,
-      .open-all-mobile-slot .open-all-tabs {
-        min-height: 36px;
+      .search-row .custom-select,
+      .open-all-mobile-slot .open-all-tabs,
+      .open-all-mobile-slot .open-all-feedback {
+        max-width: var(--format-select-width, 100%);
       }
-      .open-all-mobile-slot .open-all-tabs {
-        grid-column: 2;
-      }
+      .open-all-mobile-slot .open-all-tabs,
       .open-all-mobile-slot .open-all-feedback {
         grid-column: 2;
+        justify-self: end;
+      }
+      .open-all-mobile-slot .open-all-feedback {
         margin-top: 0;
       }
       .open-all-desktop-slot {
@@ -658,6 +660,6 @@
       .catch(function () {});
   })();
   </script>
-  <script src="album_finder.js?v=19" defer></script>
+  <script src="album_finder.js?v=20" defer></script>
 </body>
 </html>
