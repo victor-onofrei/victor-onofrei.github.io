@@ -151,6 +151,27 @@
         "vinyl": [{ "urlTemplate": "https://www.libristo.ro/ro/cautare?binding%5B0%5D=AC&t={{q}}" }],
         "cd": [{ "urlTemplate": "https://www.libristo.ro/ro/cautare?binding%5B0%5D=AA&t={{q}}" }]
       }
+    },
+    {
+      "label": "Musiqa",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.musiqa.ro/cautare/tipul-mediului:vinyl?phrase={{q}}" }],
+        "cd": [{ "urlTemplate": "https://www.musiqa.ro/cautare/tipul-mediului:cd?phrase={{q}}" }]
+      }
+    },
+    {
+      "label": "Vinil.ro",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://www.vinil.ro/search?q=%28vendor%3A%22{{q}}%22+OR+title%3A%22{{q}}%22%29+AND+product_type%3AVinil" }],
+        "cd": [{ "urlTemplate": "https://www.vinil.ro/search?q=%28vendor%3A%22{{q}}%22+OR+title%3A%22{{q}}%22%29+AND+product_type%3ACD" }]
+      }
+    },
+    {
+      "label": "Old Records",
+      "formats": {
+        "vinyl": [{ "urlTemplate": "https://oldrecords.ro/index.php?route=product/search&search={{q}}+Vinil" }],
+        "cd": [{ "urlTemplate": "https://oldrecords.ro/index.php?route=product/search&search={{q}}+CD" }]
+      }
     }
   ]
 }
